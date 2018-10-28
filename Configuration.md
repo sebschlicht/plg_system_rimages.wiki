@@ -36,3 +36,12 @@ Having no breakpoint packages configured effectively disables the plugin.
 Content packages are processed before global packages.
 Besides, breakpoint packages are processed in the same order as they're shown.
 Always remember: Once an image was handled by a package, it's not processed a second time.
+
+### CSS Selector
+
+The plugin uses a slimmed down version of the CSS selector, it has a greatly reduced range of functions!
+The following features are supported at the moment:
+
+* tag (e.g. `img`)
+* id (e.g. `#slider img`)
+* class (e.g. `img.rim`)
