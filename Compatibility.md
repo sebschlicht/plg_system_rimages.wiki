@@ -3,6 +3,10 @@
 The automatic generation of compressed and/or resized image versions depends on *ImageMagick*.
 If *ImageMagick* isn't installed and enabled on your server you can still create them by hand.
 
+Additional versions of your images will be stored in a configurable location of your webspace.
+Keep in mind that these additional files, naturally, increase your webspace utilization.
+However, this shouldn't be an issue unless you have very low space capacities.
+
 ## Compressing
 
 *RIMAGES* can replace images with compressed versions which is fully compatible with all systems and browsers.
