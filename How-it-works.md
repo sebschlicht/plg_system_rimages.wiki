@@ -13,4 +13,4 @@ For all the web developers and curious minds out there, here is how the responsi
 
 So far, we did not run into issues with this plugin.
 In case you will, turn it off and clear your caches.
-Though the plugin modifies the HTML code of your page it will never modify and content such as Joomla! articles directly.
+Though the plugin modifies the HTML code of your page it will never modify any content such as Joomla! articles directly.
