@@ -20,4 +20,4 @@ This is fully backwards-compatible, users with old browsers just won't benefit f
 ### Pitfalls
 
 Due to the additional `picture` tag in the DOM tree, this feature could nevertheless break JavaScript code (e.g. `$slide.children( 'img' )`) and CSS directives (e.g. `.slide > img`).
-However, you can easily prevent that by using appropriate CSS selectors when configuring the plugin.
+However, you can easily prevent that by excluding such images or adapting the respective jQuery/CSS selectors.
